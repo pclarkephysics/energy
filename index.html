@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>St Oscar Romero — GCSE Physics: Energy</title>
+<title>St Oscar Romero — GCSE Physics: Energy (v3.2)</title>
 <style>
 :root{
   --brand:#a51a24;--brand-dark:#7d121a;--brand-soft:#fdf2f2;--brand-ring:rgba(165,26,36,.18);
@@ -899,6 +899,49 @@ html.dark{
   #print-mount .card{box-shadow:none;border:1px solid #bbb;break-inside:avoid;margin-bottom:10px;padding:12px}
   #print-mount table{font-size:11px}
 }
+
+/* ====== v3.2 WORKSHEET GENERATOR ====== */
+.ws-toolbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:14px}
+.ws-topics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:8px;margin:8px 0 12px}
+.ws-tcheck{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);cursor:pointer;font-size:.83rem;font-weight:650;user-select:none;transition:.13s}
+.ws-tcheck:hover{border-color:var(--brand)}
+.ws-tcheck input{accent-color:var(--brand);width:16px;height:16px;cursor:pointer;margin:0;flex-shrink:0}
+.ws-options-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0 0 12px;padding:9px 12px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-sm);font-size:.82rem}
+.ws-options-bar label{display:inline-flex;align-items:center;gap:6px;font-weight:650;color:var(--ink-2);cursor:pointer}
+.ws-options-bar select{padding:4px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface);font-size:.82rem;color:var(--ink)}
+.ws-options-bar input[type=checkbox]{accent-color:var(--brand);width:15px;height:15px;cursor:pointer}
+.ws-export-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-sm);margin-bottom:14px}
+.ws-export-group{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ws-divider{width:1px;height:26px;background:var(--border);margin:0 4px}
+.ws-summary-strip{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.ws-paper{background:#fff;color:#111827;border:1px solid var(--border);border-radius:var(--r);padding:24px 28px;box-shadow:var(--shadow)}
+html.dark .ws-paper{background:#1b1819;color:#f3efef}
+.ws-paper-hdr{display:flex;align-items:center;gap:14px;border-bottom:2.5px solid var(--brand);padding-bottom:12px;margin-bottom:16px;flex-wrap:wrap}
+.ws-paper-hdr img{width:54px;height:54px;object-fit:contain;background:#fff;border-radius:8px;padding:3px;border:1px solid var(--border)}
+.ws-meta-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px;font-size:.82rem}
+.ws-meta-box{border:1px solid var(--border);border-radius:6px;padding:6px 10px;background:var(--surface-2);color:var(--ink)}
+.ws-qitem{border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:14px;background:var(--surface-2);break-inside:avoid}
+.ws-qhead{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.ws-qtools{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+.ws-qbtn{border:1px solid var(--border);background:var(--surface);color:var(--ink-2);border-radius:6px;padding:2px 7px;font-size:.74rem;font-weight:700;cursor:pointer;line-height:1.4;transition:.12s}
+.ws-qbtn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.ws-qstem{font-size:.93rem;line-height:1.55;margin:0 0 8px;white-space:pre-line;color:var(--ink)}
+.ws-lines{margin-top:8px}
+.ws-line{border-bottom:1px dotted var(--ink-3);height:24px}
+.ws-lines.compact .ws-line{height:19px}
+.ws-lines.extra .ws-line{height:29px}
+.ws-ans-box{margin-top:8px;padding:10px 12px;border-left:3.5px solid var(--good);background:var(--good-bg);border-radius:0 8px 8px 0;font-size:.86rem;line-height:1.55;white-space:pre-line;color:var(--ink)}
+.ws-eq-appendix{margin-top:18px;padding-top:12px;border-top:2px solid var(--brand);break-inside:avoid}
+.ws-eq-appendix table{font-size:.8rem;margin-top:6px}
+@media(max-width:680px){.ws-meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ws-divider{display:none}.ws-paper{padding:16px}}
+@media print{
+  html,body{background:#fff!important;color:#000!important}
+  #print-mount *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #print-mount .ws-print-q{break-inside:avoid;page-break-inside:avoid;border:1px solid #cbd5e1;border-radius:6px;padding:10px 12px;margin-bottom:10px;background:#fff}
+  #print-mount .ws-print-line{border-bottom:1px dotted #64748b;height:22px}
+  #print-mount .ws-print-line.compact{height:17px}
+  #print-mount .ws-print-line.extra{height:28px}
+}
 </style>
 </head>
 <body>
@@ -907,7 +950,7 @@ html.dark{
     <img class="crest" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAB/lBMVEWiGyGlGCCoHSWlFh25T1THbXDFYmizZ2e7T1bWjJH3qqrCv8BfYF/zbm6qqqovAAAA//92KytAPj61PVe5OUChn5//AGNCP0C3VFuBf4DOJSXDYmbSiYp/AH9/f/9///+uOkC1OUCqVQCqVarCOEClGyQAAAD+/v4HCgqrJC0QFRWjEhyRHSWiCxYsFhfv5+hQGh1vHSOcBw+4R07Sh4zY1tbGZ23LyclWHSBYWFjXlZm3tLTLdHru19njtrlISUk0Nzfqxsl9AACYlZWtAAC0O0SwMzt4dnaLiYndpqlpZ2eqp6i8U1oaIiElKSn/AADOfIKNICZzICTCW2O/AD+mGyOmGyTiqq6nGyTanaLAvr6SAgKmGyP///+lGyPCVl0hDxBQICKqJi3nvcE9QUF/AD++W2GTAQOnGyO+Pj6XAQaqAFU5HiCeERgYIB56AACjBg5gXl6qIyqgnp713uBhGh+mExuAfX6lGCSoJCquIyq8UlfCSlLilZlPAACNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABsji4hAAAAgHRSTlMapMxXpabOA9feA///BQMIAQb/JZv/Av91/wh3sQICAk/aAwP//gD+//7//v/+//7///7+/v/+/////v/9/v7///4E/wP+/v///v///v//Af3///wELq7+z/7/LnEBUf3//y3+/wT+Uo4EbwP//v8qc/9s////dP8VVpKw//8KFjpS46MAACB3SURBVHjazX0JW9tI1q5I0ulkZnrWb+Zb734luVQuhKVCtoUkLIMEAmMMDhhCgE7oJkt30ulMel/mr99TJdmotHgDMrfmmW4aLKveqrPXOack5WbG7vqjj+OfPjl5fvfHhcM7R8iCgWQYpvXgwcKLdz/c/eoP8Wc+f7S+e0Mvlm7iS9qfx5M/ufvk8IiYNn1ow8RRX/VNDiCIVNvECIc9en/hyQ8Hf2MfXm+3//8AsPuS/fPXkycLD5weQth8b2LZc2HehhsZDAAyLFV+jYxL3fmZPvxFlo8OnxywF58+2v1nA2i/PGVf8u1hx5QtV4fpYpfCrLFqGwi7EeE7QHoq/CpULUM2PN+Q+Vh4dcKpqf1PBPDFJ4xuvj0K6PsBkg0+TVPtYJhyBD8Tf8B3QDaoLiPi6ewPnYjw+WOT9u6/ZRja1+KH+QFwEv7q7X3bwkjmxBLA3HFfPWfzdFQTkwsvISHbxTJSI7b2YR/zTTH9ILSpdfTkAL7mZfuDA2ivA90//xdn4Hg6X2JCAAA1cEe1YImJlQCA6TuIREA3oWrztefzB1ICeiI6o7GFuzD9L9ofFMAubPqzbx8MqK8Tw7YIvlQdGtmuR2Ch2TxhB4CEvAsDkcCDH/gfaEw8fBDPZ4RmwRYR9OBfTuLv/EAAdmH1D17IhKoEqIYgkDqhOjBDRuoyOVYJhgUGmiK+C1P2PUIYhRk+EBQi5x2+BYap6ha5DGFHbNf+pbcAED7Z/SAAGPGcLHA2HGCZLTqbkW4bMpBPCP91MUDIuUAY9Xyf0mPfQvQ9/AMHuklIaHO2lvty4KsePIk9PSCY2tYCTOXj9q0D2P0CiGfBsRg/IhtxyQM/kYHLgKgRW1LHpg6bJFNmIJyAf1FoskX3aM8O+QYgHzE+ocSgqkmY2KUE3YNdmFkizQiAEc8hAuJhnMpnqDqMUUlfDZHseHaH0TfGKWqPB+b/N82Yh0HYBhgZFIhK9bmugB2TKWW8sH6LANqnSvsFI+DLaMiRRuRyKFS3TTlgyz1u4OTPxIoi9JpJok6yFA5GsCMDc6GtnLZvC8DnivKKGzfE6vSHQtFUTbAfUAfhhGqmGoiY1LEdjC01HP1S9zBC569goW4FQHtX+eonS+eGQscBKeLx9USq68C0iTzbALwhgocCMD9QzEZU5TLJuyfNAmFqAI+UP77q/dKnOohBbDoB7ek+px0rt+rVaq3WWFpkowKD/XtpqVGrVqsZtmDAI8fARsdimtrHBESv3gu//W/TI5gSwG5beXbnfECwETjw3tDrBQbSdWekWYdz36st8Vlr2k639dkqH5+1ujuaxrEs1faqGbi203FsUBCRbg0ssFtBKKE7z5TT3ZsEAJLhCbzCge+O6YYar+UwEhe/yueuvWk1N9ZW6su6mhr6cn17baPZAhjaImxG6rHXptVhthHYqsi2dY8JVUJeTSuOpOnI5/tDeId/zC1hFMCyoTCm4eHYq7HJd5ubK8LEs2N5ZbPZBRSLKQwYNHfguD7YhIatAnOQwI7oT+3pEEhTWQ4HR0z2RHosaaiMdA/sh5HMqTZg9t3mWl2datQ3mzsiBlnu+JR9IdNn4D34HfOX+ydTaTVpGunzJF6pjspEkIyp3OkhfEU5MPvWxviVzw59ZasrYDCwhZjLwA3ZiBCCB8G3jPWuDWBdOf0xWWnsqSb4VLADV1Kz2tAqO1sr6uxD324CLS1Vr5Rcx1P7YLXqLtsLckzJj9JkMpoEoK20F8hwushXndBMzBk+/SVNW10rXHtg25XtNT62syw9HO5mq6JdQZBNz2L7bBIGwAen9EiaKE+lSev/1QMaDQkGyz3fo6P5A+1ozfzi6/W1rdXWDpebyQCh2lrdWKvnYazANizWRprBRMThTjMOwMbg8vTldQA8Up471LJVvZNsAggMksy/CtPfqudoe2N1J5b4S7Ua011Mq9VqS1w7aDur3+V4pb4FEKojCMQ6ZoxGfGbmgll4MgGBNGH+57YB+tFVzYyVVl2C6S9nZv93Jl0qGTl/pZ/3mbACabWdwVD/nZbiBTSQCbh5zMgLjv2BczYegTR2/j+QQR8zW033RYXbqFSamdXfbr7JysYiGExm5bi+3qxo+8NN6Bx3+r7aw9gBpy2w6A9jJymNmz9oXx8Es4yMS2EL9hcrLXEKy5vdKWafYNhnWmNT3L6V1ogVcADudQBCSfVB2hlO7zlMZQ4A68o75mnp8Ze61pXafappm3kyblSnt0WZ5stS4OYVHTE1AK90uao0fXncHkhj6B8sRFgGm3tc3nlK9jSXc9Pfn9GcZqSUgbC8WtGSTUAsRKkGXJz2QC3cLd8DqXz+phVihI9B/RIDRWhE/dqaIMvTQmSmsQcQNgR+XtMqT0dxF+uCcLGkD0C5lSOQyvTXc8fXGeFjW/Wt/nHCAiA7V5czGz8S4zMP2IWdtcwmfJksBjaPme1LQPsDGTknZRpNKtNfFsXIZaFBw7RHmqymVTYE6mkJ068ulYzGUqPR4D+wURUgrArS7DttSEbysQk776kOUwsu/arEqpBK7If+BZiFFlAPCgnnKS59tO52+m0bFa0hELY21agK7Kxpwppsa5XkO5FNj3Ud9DEGE8br/6N4D4oA7H7y6wNX7RHwT30H94LYaZXlRqW1nFl+kfirla/rE8dWJfMQyOT0Jiy3hghkcHUQrGOo64H88x2p0LqWCgno0EJUpRY1wYpwr8i/qYsc18iKFpHAisdGJcvyGbmgAyMMxSlm8QvVBwrG8mEhI0tFBPQKM5tEdQ3DCAa90fy30vPYKpA9VfEjZQD2cs/lvvvLoV1hwjy8JJz0pAiBVLD+Jw4zyw3QhOA0GsbwHWnltfyvlQLFNS8AJpz/nKbOzdHqUC8JQLFxVsDIUj761rZ012b2QwAs1Iv9Rph/epfr3Rz5zEBCewWPNirdehEC7A/IVejg+7yLlgPwF+XeAJFOyMIlSNeRXDD/7StZl90BHcYYLwxGngcSCa2lzau10R7YIZBB8qFDZSKAPyl3fwllBxnyZUgQ2FSoYP4VrVj1ghjd4QGhIh9zZeuz7o72ZudN6cOV7SIEKDKR4ySGzJMcEUk5DWb7mJzrl0bgmyiQC+a/Vmo6JIqMBeS+zs5/i4Xo4r+XPZ17TUxE4XvVHlHRQXYPRAC7v//DA191Q9DBlkFVxNdf/lLg37UpTJ/q0yw7b1WeTn5qsfJ3gQ9iWWSYljH6zNHpF+MArCsLP6PAVQeyERjUjg9JxclsT2e6Pa0IFkK9kOkLEGwL7B6bdvhq/gZ+pXxRDmBXkfgDVI1AA0aJ91Jppil5StMzI5BKOLeAD9Lc06ykrHRiGK9l23NOxKipAOD3yk9WvGm63rFjDbyvtdIrqWlTms6L6cfU1cUp3QRNS+9c60ra4cuIosgNnI+U0zIAHyvP/ZjcCLMCufyFb0xpmOXutPOXl3bS4rS7OK2jo3VTzy2P1os4qt1hgTXLfi5IohSA9v9o91WVMqEL/lAUM/CisKetytS2/1IauP5maWofobIqUmyyAXpkYNemnh9gqb1bCOAL5QWKbNC+GBwxc2iAfieIksb0zkqaFpa1qQHAK9My47vkldi9ZCeiiCnYF2k+llIS6ABkLkW26pqGGXsw+8JyrM0w//kByEuCOliNN93oHRPdNiif10HKokgDOERgu9qGCe6DnXBimg7q2iy+by0tR+vaDNCriyL2+K3YsdVex+UJI4cpLpCu5i+BoMJG3ybs6BDHwnxbYIBZfPda5fGcAEAEpyXY3xNtYDh6xzJ7XDYeXCGQUiJ0YFsm+JEOMR0Sz6EpiPKZnPdrAIBnNwRtUIvDFOrooPlQ+VsWwBfKia/6LggMT7diFxIkqF4gDz4AAJB9BUQkDwbWlUm0ngFwqnzUAxcSdWjku0MJtCbolOqHA1AVtOfmUBJdOQaHWQAgghA7XAMtYBjJBlTEL5kx+nMtAPD05njue6bsCgC+UA5ZIBL3bUu2YhG6lFZhsI3yhwQgyr+ViiiFDYwXhlsgJX78M1h6FlGVHfeYz39P4OBmpfphAdQEj6J55YayRBjq2eYwTCQlaRwLsmXTDjsh8WIROnYJbh8AEEC9gAAwSEgwlkNk/6fy8RWAXaWNPBdEkGtiZCZG9IagDqsfGkBVMAK2YhbEJshI4l4Yhtn7U2xWcwAvlR8G52ABWboa4EIanPn91wYAQrCAB5HXM/CFC0isxCiVEhnKjGds4MiPZVVNsKg+06ofHkDRFiDiBLJxrCLiuQuxXyBxFj5xLGb9AwYvuJkNuIYtNG4LcC/A4KzL9KKDnnE2lvhhxlvLJ2zpkRHbGlVBBM3BAQzAb68JQNyCWA5ik8rY93EAPlccaWQAdv/3kex6iBCZYMopqJG2B+vzbIAIYHkeAOAT1XNkgDvHnhdyl+v+H09jAOugBHCgqoN+YEaXzFzd01avpQNyPDAfADHUuqoN87ww1wY0+orRkMQo6AX8MozYgVd8FrmfNqNnV8I3BUBefKOn3ak4RMGEjdz3YLLv2BG4xJKWj4jBHHnTTLJQFtOO9cxW0NAjuz6AWtqc1HcW41qEvhnpqt9D1n0mh1g6yLPXD2gIPIySFCZx61paVf7n8AAYpaIk5RMBYnd7ocGWmk1eAjPiFdVVHRmG3AvlnBlXn+/dN7IDojAZSnOvQ+L82uAu0JCk/Ea5N4DfWia1PMpjQUJMamMuFr4hAGJ8Lwku9TmtsLIKFuOSdpVfe+fsQB/cMT1RAumnWikWjnNBYVRnZOJ5t1Fcy+HxIDd3kGGqD/+g7ErgS9omNi6pwfg7t3aCEljcabExVXjuZgBkaCi26CILhA0O1YhKAOCl8uS96lIbAVuEedTfpSko0c9TUdX1NXFMQynPTOc0hAyqHzsI6ZERgjKWfqN8RDsgl3TPiqsC9jJ2XPrbZgIwb2BLGKJK1fa4Mr5Elq3r2EALyktJefm/QADhgPpqHA3aT58yiG+eCYB2IwCWtAJdBorYd53Iog+VU0k5iEsSCAmjfFR2O63FhjuwOQ0A4WvcuQHURKMgpkQTezoiyPKjX0GMniVHyjKKy3MKGV8AsDYdAD1NvfMCKBCJCFNfZ6dfRO49AwBPRh/Gcs6Sbgl2UPKn7WmMC/GAo7U4JwB58bOsc89KPcK4+oKcAYDDMREZXdz6BMA0aqmqNYUzPm3vJphgkzMBNnvc/QrMnxcU6fRojPxeEdZ6tDlTrKdg0LJN25+bCVZy84kjb8gZqP+lSBJPf5dHhQzC0VCGXYcAtkd5VeWvbYnHrK15EVTTFulQGGCOARvWQ0V6xupJWLFyUs1QzsMp9tjkxRhxYm5u8CIOLZNVWmepaft7MFKfnN2raS3GJeJynIUV0Lb03ILfmwZCNjVyAbnPFuVCAGqdlzGUDE1rbSznSh+aO/kn2Nl9bQKQvCpDpGf1WRBaVy9OpG8HHdmmFP7IDwX2iuy/PACW4h0np28KgyerP14uzvSob/919PmNja2t5mqrFRfXwHaWoljsZlNdmBhSddeznQ79n9I9WHjs0c5lfCwsOEEZBSpK2JsZ+vLjtY3VLoBY2p9CI65VYmOCctVrGPTfpHsOGBIsNVRGOaZ/LAr82wAwythv7pSkLgtG1UosRwNeAINCW70n3dM9247MEDt8C8oNidsEwCXMWqtSpCEFY0IwaxGl5wvSQ89z4y9ABcZT9cMBYAvWKkzEK5CjXIyC/4LvSPcRq5c1O9TLBySyZudtA2CJwNrTcdZQEpqQO8ABxCAE3ZfQ8NjAmqQGBAD6yuZWs9lczY1m83cbhfVY+vbG1vABeHJrY3NtJS+uUsnHJYogdsocy7KcHvVsaWSLxlIoYzuVAWDlAkmZ5KfJSH6INUErl3O2tjN8YPHTxZHC6Da380mBixnC/V3OHiXeMAUvAYAJOo7L9D4Vg4pyMYBmZfGbUk3KymbE/Lc4DXFfeAA0dlx32V3LQhURZALN8Q7YJpL71MAhlYAbCAmO1SQ9MxOWLgbw7xMNm6rWFSmjLD5ZzaV/X2XLDd+6mo+QmqzFBi8ukRj1+6pumRTnAXxaCGDISVN7UuO90H1Ny21XowzAFVFgkxWVh1JAXdXrO4keEwF89qlcJEYfT+HQZJJ4P1scm92RJTgh16yAqrGDMDEpMC6VeqofEJkOzekxttwIwF+n8sjS0kDfWRqfn5J2QkYBlGIATAEQe5hgO5Bey5e0B/wgd+RJJDSTU78opo7VJrGMnmGDWgkJaXFU0aPUcRzLiSQWjjOdgWXZeBITzxiVSE3ptxMAZPJTxJi4yMSxFLIQM+UMgjtSIkX7nsfF6OIYMTpTYGtJPCacRHSLb9yyLSgQoyO3UsZSosdGmniMIhuqlM1bALBXEUvTriRdkSZODXCJ2VlBYCYZ4uNMiarWXK7X68tb2qwApgjECCuXXrxJAELToUgOnKTKdpwxVy0s4ymNK8+0AyJgvs17RcZcNgH1SLqv+iw7Yth2JhOGEWdaY8VU7H83T0KiJ8UeGfJ9dYyPyADcGfCTPURY3cnsO3+DANYyxkej3KFB5rAsZUH6rzjFmCf7lcSRPgiAaoaLR2tdEGnDZoQQBilq/PyT9BGNs6WJx2O7tbEb9gEBjHyvIqfeZB/wjmn/l4+khYHD98S/wJNZ5lYBrBXvQEasMADE6XV6x+9dXdWfSHeRz80KH8mTgtO3zAMrmVBeTS7TTLiDiIF7RA7pmfQM48vIO7YKw+LNOc9Y5wCQFaPDcHCJGkB9XwfpaZ1IEquNAA95mBSbCe7ufSgAi63icjNBRaesWtPqUYycX6WXR9ySpn5k5g9ZryGGZjYlMtbc0JQXI20po5B15rt4qEjKAgoc2VGtIC56FhBfQwzNCKCRCWeP1MCS5hac8jF6QVbk/8QA+Kpj+L5BAsqStm6Ki2cDsKc1SwoWMzwZ/5Zl1iBQA+RbAPD2Yc/AvMkgnRwZui0ATzMbMDJGi3n4mPFphDBiZ2QnNJRld0BIfPKUVRy1mwAwySYRK13Suf6ZY9alOKwVmWYfvMpQZqeUbRoYRD02QtdFZY/cMgCx8EeIwhQsJz6nrBUfwZF35zeKxLJt+sdqgAZ2H01hf98CgFqllamAXR0Z7IIaiwmaOGYihwb3lE+kR8qrwLZNGXHHRr6pdKHpAVQblVU9S0D7I+n6Xe7AiDgWrxAAA/o/lY+ldeUZmzqWwzCpWawVpUndFhPnuhqI1VJiuk2sBXCodwjvE0T/AgBY/SRivRJHOYvjjsluFEDc1y0bWBQiixlqSISoo/qOGXQ8i+eNriuHMnJVn1qWFyO4EUGaA5DpmhF3AexuPc4dEaRiu4UpZ7D2HabcdIdVQUjKI+Ud9twAE2Bsm6c8LYkuROMmAOyLXTNYG8Bm4TmC0C2hUSnK3WUnM0HfROQdTJ5lLp6YPtPM4ORYfAtuRA7lAVS2lkejrPC+3hLWSyugBRRhULo8veCAp10qp8r9xK1k/X9zPsScia95Esq4XEWHOBtit4F90RKNZZDF2muyjhn4iBWFska3ykc83ZIYVtLEoHYDqccFACb0bNDXupnDmcW0ITd0EGzLAzPCxEbwI0tf58nf0oBVsHY81cJJCdz1k79nBVDf6GYb/VSFQqDVOGMHhUBAEYhM5/gvrKqV93BX7lywChqYfxJkb1xfFcwCwF3ZaBX0KWoUZW6ytuKEIjNSHyqnowKIb3Hfti3WvdIsMifm2YIcgIzLwli5/tuV7c24iediPliWzZyOlYCnuoMLasjGL//G65ikpIqMpa+wDVITNhYNgcZN7IAmNB953NXiJqoVrSTVo1HAidj0Ldt2KCEhPRmVoMAPR8Pem2hoX103gT1vC9XEgv/lVuXLWm1vb6/00KOVr8OSkRMahqxG/YuProqAgIbOho+FZqEAaFwXwH4cHE6HTvR/HXvYWbQBctAjIQhQS1WH3eekVD8JNiyLFhyZzLEFBQCyCEC+NcacOrVyDg4ikcvbzIIgIi+Vq0I4XoXCDz1AyblBUSli49qaOEGwPe5UXtiAgjq4MLKOewABCP0Fa4OdKgY9YABsjGw1GlriW9eqxCoEwOrlt0XLs6zXjRBbSEQQxqx8xnYQ6GFJKAblJqls2L5+1dHvS6EUa2Z1XAyAIVhTp2hVtCi+PU5hCZ2OGchyn5rOR8rvMwXRz3Bo+6oJnkLcmTkjhjdmtYiKeCA5ExZsonpX2590ahkrYaAbXwUjTfc91Tv547pYkt5mTRlAjeHQG9gxFzTSaex6d0Y+LnUpswjcVuXp+HPjoYdmmtjuhH3HjryfRg1WpFFXBiZJwchzI5ycNlW1HX3+kuJyjwwQbGTO85bGcbAen8khbJsGu/KAZTqd5JoCgEw6ZAEvpIK/OWrLsFWgSq7vUuYQZIWR+OKvh7XE4PMachRihBaU3YLGGM+Q5XYwS7sJesmZa1qXzEhEY33ibAMoURiBCtDT5JdQGAU72j1HFL0ubIyh/B9lwT02sO+Cz6Bf4jwp1mfqLDHeqW9kmnCtaClWFiTQ1bqFQBqe6lsULRS1JlHWT786v8SYqgi5w6ZcYnenzVnU2YSoRCOTQFjvjj7yNNMcJiWkMIOg069Oi5rDsIo4ahiWikxzdBPFU0FiNGdgA+HA+XFe2Dcy4UR9NVkekQGyiwYQ3Hsw1cIGSaf/cGjftTHGJZk8+iwNktIirF6grXIBua85K4uJ+wUNUZDzj//eLm5R9TflbZ928BiJvDx1iy0xuFRYBJQLiTJhNLklFnon9DkTmoSt/+YOwWMjxyvT9hjKZPkWxmZqYv9SblcIDKz+uWDHj8RmfyIAEKUFWz1Hm7lsEKU4MFCrdEUEj3eE7LlmXkezYFB5mzawUF8UGbYbMzb6y5+altTQ1EQ3E2hmraBRnjCy3RYzrQrXpaP8M2Krws3pWhVmQhCrZQi0emke9ahtapqA/iPTuDbXLPKgYDrZHoilzSK/+eYbHrit5NLEdXbTAAz4xDeZHKSS2xeKtzpDQPl2ne1UYVwawfY0VJTEb990V7cLFnS1W5QuVc2lvQ5baxW9ZGK7TnYd1WHRzAQE2yXStFrZYClpZR1TdZdlrK1qY7977PwPEz9ybMta5fvCtRX0+0qxH5XNOCkcv6vk93dtOvqZqmUtaIkzuZCKNsWgTmNyzk/hyKbEFyEoYbODaZoGM1n6pBhBWrDozcJqkbkAyHtaZZpgxZRtm1mQ5bAYQVNcpRwZTUVCeQAgS4Uu+M3i+U/dOLtEG+Ral690K0vZapFNfeLIFiXAwnRXJlIny0+cunV5CSPz5tBCbHArswngRe+82ZkwMhJsX6t8nV7+lZ3iYt+j76dvHl+iz/hmi1S+LZ6plLbvF0dm+QXy//dKSZ74wSzt+9kenBWrqswFCvqGVlmaOy2N3QUjUP/yapmOlGa7QEEIWGfJ6M1fxSrVypwQ+F0wgslX0FA/GXfzGmzyJSIlCICMxNeurAKEvXlWf3UlsxRlZQZ3yy+VGneNy5PSlRPjm8mFSrNc48KvcXqcKeKrlN0Ec6b8Y56LdEoRsJsz/pzJ8tzagW2YEsP+UiV3jdNKq/wykrNxl3qNv8robEyOSeYeHH1tVQOLefJVRkvwsewVYPWmppW2Nj8bdxHQpMukzsYKkEwp5PLmqhZXZxfbqsmtg6tr2ee2yqln0vwnXud1Vp5nlb+NCOayvdXS4mL54W1ee3vsQq84O0VrbW1nH6mPv4ln0qVwEy9UOzgaC+HrvEfIbj5sdTVN7BPQbTU3C6pXhQvViuyHSZfaTbrSbl2RjuSxEFa39cJa+frK39c2NzY2NjdL77TjfDPuIqHDa19pxxD86cVYbaRVunNdKqiuAO1Uxt6h9aJ9/UsFU9c6lkHg14ttzIZBX9loTbzA7MmNXOt4dbHmOK0KpNTdWluebvb1NdZWY7ExXnsfHdzQxZoxIxxOUE7x1aatSVeb6itrcW5HbZLtcSiNF5+zXy47hX3AxfxOyeWyK/xyWW18G48U+dzk5bL8et8JZDRkCEChjb3edxqz7/Bg6tvGp75gua18XrIJJHNHsby3t5dcsPxp+oJlUUEjmWCErrn8s11xzS5IL3gbtmxqETyjNU0MdEldnxQv/+4tXHEdQzjL0RGxPISobfGTXDwFjviG5g61L0Pkd3IPHJ3d1iXjsUqQslrN8HsGIi67s4YE50E5hmEBcGAiSw4sflVwYGU//QJ0761d8x6LowwdkUgPiGGzpYw8x6Yh61zKKArHY7jmvOe4jNExdTwdsfvtDURJnnqmp/65ACi7n2cgYOSq9DXLFbxwMSGOapLzyKMBNvtmxzQD1jOE5V4g24uQjH3HIMjtsHs/zZ6KctNv7yq3CwBeIewCoizHyHvNMmpNlj7rwuqy5uhycKFaVk8/JoHNbzY0dRMTS8es0SbrAqH6lm8ZDhJWvz3zdGYHwJWCchDzgtHxMbs7zsLYjy9BtYGAIh8mSKhuYMOKCPyJ3TVMKPvL+0SGst7dBrIMOymsfXGgzCJ7rgcgXqmDF0eMA1RkIGBkglSPTyVkdwuzH8nxexJaqIdZIyPVxBjIil/CLce9l/uwY4ahs6znoyds+rtzTWU+ADEhfX92KFvnUYA7rJKUX+Ia6zSd9WkxovescxojEVuO1MCgpkxsTvbYZLmROsWdyDvHh2fSXMRzPQAAgYWaDt7eCSkFDLALEatsYZfYI94wzYh0R4/zdmx+/7nTx/hc7ROEiMWElq9TJ7jz6hmL6Lfnnsb8AJidzd578uoIKEJ+berI4HQih+o5A+D5htUjAUuUCTF2XWphhH0mqhij4L4VHr094V+ze41JXAcA24ZH7OXP3h1ylWz17XOCjIB3XiUXPgkD+Zi1rIf/Rrrax+yWUr8Pn8Ly0cLzE+V6i38TADgpMQzSwbuFO5b1f0GLmccq75PgeiCFeheA6JhdDhCqMUOc96w7C+8kpq92H7Wv/frrA+AYYvV58vztj0ey2bd6wBQ91+/1bDUisuX6Foidn3+GdT/68e3dOE64/nn7Jt59IwA4IT8a5kGePH/1auHw6A5rCMo0sQxa7c7hIcz8B+k/EsQvr0X36fH/ALueq3YoDKpWAAAAAElFTkSuQmCC" alt="St Oscar Romero Catholic School Crest">
     <div class="hdr-titles">
       <h1>St Oscar Romero Catholic School — GCSE Physics: Energy</h1>
-      <p>AQA 8463 / 8464 Interactive Revision Lab &bull; Foundation &amp; Higher &bull; Offline Single-File Edition</p>
+      <p>AQA 8463 / 8464 Interactive Revision Lab &bull; Foundation &amp; Higher &bull; v3.2 Offline Edition</p>
     </div>
     <div class="hdr-actions">
       <div class="rag-pill" id="rag-pill"><span class="rag-dot" id="rag-dot"></span><span id="rag-text">Mastery: 0%</span></div>
@@ -932,6 +975,7 @@ html.dark{
     <button class="ntab" data-v="calc" onclick="goView('calc')">Equations &amp; Calc</button>
     <button class="ntab" data-v="rev" onclick="goView('rev')">Flashcards &amp; Quiz</button>
     <button class="ntab" data-v="mis" onclick="goView('mis')">Spot the Mistake</button>
+    <button class="ntab" data-v="ws" onclick="goView('ws')">Worksheet Generator</button>
   </div>
 </nav>
 
@@ -946,10 +990,11 @@ html.dark{
   <section class="view" id="view-calc"></section>
   <section class="view" id="view-rev"></section>
   <section class="view" id="view-mis"></section>
+  <section class="view" id="view-ws"></section>
 </main>
 
 <footer>
-  St Oscar Romero Catholic School &bull; Science Department &bull; GCSE Physics Topic 1: Energy &bull; Progress saved locally in this browser.
+  St Oscar Romero Catholic School &bull; Science Department &bull; GCSE Physics Topic 1: Energy (v3.2) &bull; Progress saved locally in this browser.
 </footer>
 
 <div id="print-mount"></div>
@@ -1513,6 +1558,7 @@ function goView(v){
   if (v === 't2') { syncLabButtons(); drawActiveLabStatic(); }
   if (v === 't3') drawCrane();
   if (v === 't5') renderSankey();
+  if (v === 'ws' && typeof window.renderWorksheetView === 'function' && !$('ws-preview-mount')) window.renderWorksheetView();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -1720,7 +1766,8 @@ function renderHome(){
     { v:'t6', title:'6. Energy Resources', desc:'Renewable matrix & live UK grid mix simulator', pct:sc.t6 },
     { v:'calc', title:'Equations & Calc Lab', desc:'Solve-for-any variable, rearranger & unit drill', pct:sc.calc },
     { v:'rev', title:'Flashcards & Quiz', desc:'24 flip cards & 22 Foundation/Higher MCQs', pct:sc.rev },
-    { v:'mis', title:'Spot the Mistake', desc:'10 classic examiner-trap worked scripts', pct:sc.mis }
+    { v:'mis', title:'Spot the Mistake', desc:'10 classic examiner-trap worked scripts', pct:sc.mis },
+    { v:'ws', title:'Worksheet Generator', desc:'AQA exam worksheets & mark schemes (Word / PDF export)', tool:true, badge:'v3.2 Tool' }
   ];
   // Coaching hint
   const ranked = [
@@ -1761,10 +1808,14 @@ function renderHome(){
           <button class="qcard" onclick="goView('${t.v}')">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
               <h4>${esc(t.title)}</h4>
-              <span class="tag ${t.pct>=75?'good':t.pct>=40?'warn':''}">${t.pct}%</span>
+              ${t.tool
+                ? `<span class="tag info">${esc(t.badge || 'Tool')}</span>`
+                : `<span class="tag ${t.pct>=75?'good':t.pct>=40?'warn':''}">${t.pct}%</span>`}
             </div>
             <p>${esc(t.desc)}</p>
-            <div class="pbar ${t.pct>=75?'good':t.pct>=40?'warn':'bad'}" style="margin-top:4px"><i style="width:${t.pct}%"></i></div>
+            ${t.tool
+              ? `<div style="margin-top:4px;font-size:.76rem;font-weight:700;color:var(--brand)">Open printable &amp; editable worksheet builder &rarr;</div>`
+              : `<div class="pbar ${t.pct>=75?'good':t.pct>=40?'warn':'bad'}" style="margin-top:4px"><i style="width:${t.pct}%"></i></div>`}
           </button>
         `).join('')}
       </div>
@@ -5498,6 +5549,857 @@ if (ST.lastView && $('view-' + ST.lastView)) goView(ST.lastView);
       renderPrefTable();
       loadDrill();
     })();
+</script>
+<script>
+/* ====== v3.2 AQA GCSE ENERGY WORKSHEET GENERATOR ====== */
+(function(){
+  'use strict';
+
+  const WS_TOPICS = [
+    { id:'stores',    label:'1. Energy Stores & Pathways' },
+    { id:'kge',       label:'2. Kinetic, GPE & Elastic Potential' },
+    { id:'shc',       label:'3. Specific Heat Capacity & RP1' },
+    { id:'power',     label:'4. Work Done & Power' },
+    { id:'eff',       label:'5. Dissipation, Insulation & Efficiency' },
+    { id:'resources', label:'6. National & Global Energy Resources' }
+  ];
+
+  const rPick = arr => arr[Math.floor(Math.random() * arr.length)];
+  const rFmt = (n, dp=2) => {
+    const v = Number(Number(n).toFixed(dp));
+    return Number.isInteger(v) ? v.toLocaleString('en-GB') : v.toString();
+  };
+  const htmlBr = s => esc(s).replace(/\n/g, '<br>');
+
+  /* --- A. 16 PARAMETERISED AQA CALCULATION GENERATORS (fresh values on every Refresh) --- */
+  const WS_GENERATORS = [
+    // 1. Kinetic energy forward (F)
+    () => {
+      const m = rPick([0.5, 1.2, 2.0, 4.0, 60, 75, 900, 1200, 1500]);
+      const v = rPick([3, 4, 5, 6, 8, 10, 12, 15, 20]);
+      const ek = 0.5 * m * v * v;
+      const obj = m >= 500 ? 'car' : m >= 40 ? 'cyclist' : 'trolley';
+      return {
+        key:'dyn-ek-fwd', dynamic:true,
+        topic:'kge', tier:'F', marks:3, lines:5,
+        stem:`A ${obj} of mass ${rFmt(m,1)} kg travels at a steady speed of ${v} m/s.\nCalculate the kinetic energy of the ${obj}. Show clearly how you work out your answer and give the unit.`,
+        ms:`• Formula: Ek = ½ m v² [1]\n• Substitution: Ek = 0.5 × ${m} × ${v}² = 0.5 × ${m} × ${v*v} [1]\n• Answer: ${rFmt(ek,2)} J (allow ${rFmt(ek/1000,3)} kJ) [1]`
+      };
+    },
+    // 2. Kinetic energy rearranged for v (H)
+    () => {
+      const m = rPick([0.5, 2, 4, 8, 50, 80]);
+      const vTrue = rPick([4, 6, 8, 10, 12, 15]);
+      const ek = 0.5 * m * vTrue * vTrue;
+      const ekStr = rFmt(ek, 2);
+      return {
+        key:'dyn-ek-rev', dynamic:true,
+        topic:'kge', tier:'H', marks:4, lines:6,
+        stem:`An object of mass ${m} kg has ${ekStr} J of energy in its kinetic store.\nCalculate the speed of the object.`,
+        ms:`• Ek = ½ m v² ⇒ ${ekStr} = 0.5 × ${m} × v² [1]\n• Rearrange: v² = (2 × ${ekStr}) / ${m} [1]\n• v² = ${vTrue*vTrue} [1]\n• v = √${vTrue*vTrue} = ${vTrue} m/s [1]`
+      };
+    },
+    // 3. GPE forward (F)
+    () => {
+      const m = rPick([4, 8, 12, 25, 55, 65, 80]);
+      const h = rPick([1.5, 2.5, 3.0, 4.0, 6.0, 12, 18]);
+      const ep = m * 9.8 * h;
+      return {
+        key:'dyn-gpe-fwd', dynamic:true,
+        topic:'kge', tier:'F', marks:3, lines:5,
+        stem:`A mass of ${m} kg is lifted vertically through a height of ${h} m.\nGravitational field strength g = 9.8 N/kg.\nCalculate the increase in the gravitational potential energy store.`,
+        ms:`• Formula: Ep = m g h [1]\n• Substitution: Ep = ${m} × 9.8 × ${h} [1]\n• Answer: Ep = ${rFmt(ep,2)} J [1]`
+      };
+    },
+    // 4. GPE rearranged for height h (F/H)
+    () => {
+      const m = rPick([2, 5, 10, 20, 25, 50]);
+      const hTrue = rPick([2, 3, 4, 5, 6, 8, 12]);
+      const ep = Number((m * 9.8 * hTrue).toFixed(2));
+      const epStr = rFmt(ep, 2);
+      return {
+        key:'dyn-gpe-h', dynamic:true,
+        topic:'kge', tier:'F', marks:3, lines:5,
+        stem:`A crane does ${epStr} J of useful work lifting a ${m} kg crate vertically above the ground. (g = 9.8 N/kg)\nCalculate the height through which the crate is lifted.`,
+        ms:`• Rearrange Ep = m g h ⇒ h = Ep / (m g) [1]\n• Substitution: h = ${epStr} / (${m} × 9.8) = ${epStr} / ${rFmt(m*9.8,1)} [1]\n• Answer: h = ${hTrue} m [1]`
+      };
+    },
+    // 5. GPE -> Ek conservation (H)
+    () => {
+      const h = rPick([5, 10, 15, 20, 25, 32]);
+      const twoGH = 2 * 9.8 * h;
+      const v = Math.sqrt(twoGH);
+      return {
+        key:'dyn-cons-rc', dynamic:true,
+        topic:'kge', tier:'H', marks:4, lines:6,
+        stem:`A roller coaster car starts from rest at the top of a hill ${h} m above the lowest point of the track. Assume air resistance and friction are negligible (g = 9.8 N/kg).\nCalculate the maximum speed of the car at the bottom of the hill.`,
+        ms:`• State conservation: Ep lost = Ek gained ⇒ m g h = ½ m v² [1]\n• Mass cancels: v² = 2 g h [1]\n• v² = 2 × 9.8 × ${h} = ${rFmt(twoGH,2)} [1]\n• v = √${rFmt(twoGH,2)} = ${rFmt(v,2)} m/s (accept 2 s.f. or 3 s.f.) [1]`
+      };
+    },
+    // 6. Elastic potential energy with cm->m trap (F)
+    () => {
+      const k = rPick([40, 50, 80, 120, 200, 250]);
+      const eCm = rPick([4, 5, 8, 10, 12, 15, 20]);
+      const eM = eCm / 100;
+      const ee = 0.5 * k * eM * eM;
+      return {
+        key:'dyn-ee-fwd', dynamic:true,
+        topic:'kge', tier:'F', marks:3, lines:5,
+        stem:`A spring with a spring constant of ${k} N/m is stretched by ${eCm} cm (within its limit of proportionality).\nCalculate the elastic potential energy stored in the stretched spring.`,
+        ms:`• Unit conversion: e = ${eCm} cm = ${eM} m [1]\n• Substitution: Ee = ½ k e² = 0.5 × ${k} × (${eM})² [1]\n• Answer: Ee = ${rFmt(ee,4)} J [1]`
+      };
+    },
+    // 7. Elastic potential rearranged for e (H)
+    () => {
+      const k = rPick([50, 100, 200, 400]);
+      const eTrue = rPick([0.05, 0.10, 0.15, 0.20, 0.25]);
+      const ee = 0.5 * k * eTrue * eTrue;
+      const eeStr = rFmt(ee, 4);
+      const eSqStr = rFmt(eTrue * eTrue, 5);
+      return {
+        key:'dyn-ee-rev', dynamic:true,
+        topic:'kge', tier:'H', marks:4, lines:6,
+        stem:`A spring of spring constant ${k} N/m stores ${eeStr} J of elastic potential energy.\nCalculate the extension of the spring in metres.`,
+        ms:`• Ee = ½ k e² ⇒ ${eeStr} = 0.5 × ${k} × e² [1]\n• e² = (2 × ${eeStr}) / ${k} = ${eSqStr} [1]\n• e = √(${eSqStr}) [1]\n• e = ${eTrue} m [1]`
+      };
+    },
+    // 8. SHC calculate ΔE (F)
+    () => {
+      const mat = rPick([
+        { n:'water', c:4200 },
+        { n:'aluminium', c:900 },
+        { n:'copper', c:385 },
+        { n:'cooking oil', c:2000 }
+      ]);
+      const mG = rPick([500, 800, 1200, 1500, 2000, 2500]);
+      const mKg = mG / 1000;
+      const t1 = rPick([18, 20, 22, 25]);
+      const dT = rPick([15, 25, 30, 40, 50, 60]);
+      const t2 = t1 + dT;
+      const dE = mKg * mat.c * dT;
+      return {
+        key:'dyn-shc-fwd', dynamic:true,
+        topic:'shc', tier:'F', marks:4, lines:6,
+        stem:`A sample of ${mat.n} of mass ${mG} g is heated from ${t1} °C to ${t2} °C.\nSpecific heat capacity of ${mat.n} = ${mat.c.toLocaleString('en-GB')} J/kg °C.\nCalculate the thermal energy transferred to the ${mat.n}.`,
+        ms:`• Convert mass: m = ${mG} g = ${mKg} kg [1]\n• Temperature rise: Δθ = ${t2} − ${t1} = ${dT} °C [1]\n• Substitution: ΔE = m c Δθ = ${mKg} × ${mat.c.toLocaleString('en-GB')} × ${dT} [1]\n• Answer: ${rFmt(dE,2)} J (allow ${rFmt(dE/1000,3)} kJ) [1]`
+      };
+    },
+    // 9. SHC rearrange for c (H)
+    () => {
+      const m = rPick([0.8, 1.0, 1.2, 1.5, 2.0]);
+      const P = rPick([40, 48, 50, 60]);
+      const mins = rPick([5, 6, 8, 10]);
+      const t = mins * 60;
+      const E = P * t;
+      const dT = rPick([12, 15, 18, 20, 24]);
+      const c = E / (m * dT);
+      return {
+        key:'dyn-shc-c', dynamic:true,
+        topic:'shc', tier:'H', marks:5, lines:7,
+        stem:`In a Required Practical, an immersion heater of power ${P} W heats a ${m} kg metal block for ${mins} minutes. The temperature of the block increases by ${dT} °C.\nCalculate the experimental specific heat capacity of the metal.`,
+        ms:`• Convert time: t = ${mins} × 60 = ${t} s [1]\n• Energy supplied: ΔE = P × t = ${P} × ${t} = ${rFmt(E,0)} J [1]\n• Rearrange ΔE = m c Δθ ⇒ c = ΔE / (m × Δθ) [1]\n• Substitution: c = ${rFmt(E,0)} / (${m} × ${dT}) [1]\n• Answer: c = ${rFmt(c,1)} J/kg °C (accept 2 or 3 s.f.) [1]`
+      };
+    },
+    // 10. SHC rearrange for temperature rise Δθ (H)
+    () => {
+      const mat = rPick([
+        { n:'water', c:4200 },
+        { n:'aluminium', c:900 },
+        { n:'oil', c:2000 }
+      ]);
+      const m = rPick([0.5, 1.0, 1.5, 2.0, 2.5]);
+      const dTTrue = rPick([10, 15, 20, 25, 30, 40]);
+      const t1 = rPick([15, 18, 20, 22]);
+      const dE = Math.round(m * mat.c * dTTrue);
+      return {
+        key:'dyn-shc-dt', dynamic:true,
+        topic:'shc', tier:'H', marks:4, lines:6,
+        stem:`${rFmt(dE,0)} J of thermal energy is transferred to ${m} kg of ${mat.n} initially at ${t1} °C.\nSpecific heat capacity of ${mat.n} = ${mat.c.toLocaleString('en-GB')} J/kg °C.\nCalculate the final temperature of the ${mat.n}.`,
+        ms:`• Rearrange ΔE = m c Δθ ⇒ Δθ = ΔE / (m × c) [1]\n• Substitution: Δθ = ${rFmt(dE,0)} / (${m} × ${mat.c.toLocaleString('en-GB')}) [1]\n• Temperature rise: Δθ = ${dTTrue} °C [1]\n• Final temperature = ${t1} + ${dTTrue} = ${t1 + dTTrue} °C [1]`
+      };
+    },
+    // 11. Power with kJ and minutes (F)
+    () => {
+      const pW = rPick([600, 800, 1200, 1500, 2000, 2400, 3000]);
+      const mins = rPick([1.5, 2, 3, 4, 5]);
+      const s = mins * 60;
+      const eJ = Math.round(pW * s);
+      const eKJ = eJ / 1000;
+      return {
+        key:'dyn-pow-fwd', dynamic:true,
+        topic:'power', tier:'F', marks:4, lines:6,
+        stem:`An electric appliance transfers ${rFmt(eKJ,1)} kJ of energy in ${mins} minutes.\nCalculate the power rating of the appliance in watts.`,
+        ms:`• Convert energy: E = ${rFmt(eKJ,1)} kJ = ${eJ.toLocaleString('en-GB')} J [1]\n• Convert time: t = ${mins} × 60 = ${s} s [1]\n• Formula & substitution: P = E / t = ${eJ.toLocaleString('en-GB')} / ${s} [1]\n• Answer: P = ${pW.toLocaleString('en-GB')} W [1]`
+      };
+    },
+    // 12. Work done W = Fs rearranged for distance (F)
+    () => {
+      const f = rPick([15, 25, 40, 60, 80, 120]);
+      const sTrue = rPick([4, 6, 8, 12, 15, 20]);
+      const w = f * sTrue;
+      return {
+        key:'dyn-work-s', dynamic:true,
+        topic:'power', tier:'F', marks:3, lines:5,
+        stem:`A person pushes a box along a flat floor using a constant horizontal force of ${f} N. The total work done moving the box is ${w.toLocaleString('en-GB')} J.\nCalculate the distance moved by the box in the direction of the force.`,
+        ms:`• Rearrange W = F s ⇒ s = W / F [1]\n• Substitution: s = ${w.toLocaleString('en-GB')} / ${f} [1]\n• Answer: s = ${sTrue} m [1]`
+      };
+    },
+    // 13. Work done & Power lifting crane (H)
+    () => {
+      const m = rPick([40, 50, 80, 120, 150, 200]);
+      const h = rPick([4, 6, 8, 10, 12]);
+      const t = rPick([5, 8, 10, 12, 16]);
+      const F = m * 9.8;
+      const W = F * h;
+      const P = W / t;
+      return {
+        key:'dyn-pow-crane', dynamic:true,
+        topic:'power', tier:'H', marks:5, lines:7,
+        stem:`A crane lifts a steel beam of mass ${m} kg vertically through ${h} m at constant speed in ${t} s. (g = 9.8 N/kg)\n(a) Calculate the work done lifting the beam.\n(b) Calculate the useful power output of the crane.`,
+        ms:`(a) Weight F = m g = ${m} × 9.8 = ${rFmt(F,1)} N [1]\n    Formula: W = F s [1]\n    W = ${rFmt(F,1)} × ${h} = ${rFmt(W,1)} J [1]\n(b) P = W / t = ${rFmt(W,1)} / ${t} [1]\n    P = ${rFmt(P,1)} W [1]`
+      };
+    },
+    // 14. Efficiency & wasted energy (F)
+    () => {
+      const tot = rPick([80, 120, 200, 400, 500, 1200, 2000]);
+      const effPct = rPick([15, 25, 35, 40, 60, 75, 80, 85]);
+      const useful = tot * effPct / 100;
+      const wasted = tot - useful;
+      return {
+        key:'dyn-eff-fwd', dynamic:true,
+        topic:'eff', tier:'F', marks:3, lines:5,
+        stem:`An electric motor is supplied with ${tot.toLocaleString('en-GB')} J of energy. ${wasted.toLocaleString('en-GB')} J of energy is dissipated to the thermal store of the surroundings.\nCalculate the percentage efficiency of the motor.`,
+        ms:`• Useful output = ${tot.toLocaleString('en-GB')} − ${wasted.toLocaleString('en-GB')} = ${rFmt(useful,1)} J [1]\n• Efficiency = (useful / total) × 100 = (${rFmt(useful,1)} / ${tot.toLocaleString('en-GB')}) × 100 [1]\n• Efficiency = ${effPct}% (or ${effPct/100}) [1]`
+      };
+    },
+    // 15. Efficiency rearranged for Total Input (H)
+    () => {
+      const effPct = rPick([20, 25, 40, 60, 75, 80]);
+      const pIn = rPick([400, 500, 800, 1200, 2000, 2500]);
+      const pOut = pIn * effPct / 100;
+      return {
+        key:'dyn-eff-rev', dynamic:true,
+        topic:'eff', tier:'H', marks:3, lines:5,
+        stem:`A wind turbine operates at ${effPct}% efficiency and produces a useful electrical power output of ${pOut.toLocaleString('en-GB')} W.\nCalculate the total input power from the wind.`,
+        ms:`• Efficiency = useful power out / total power in ⇒ ${effPct/100} = ${pOut.toLocaleString('en-GB')} / P_in [1]\n• Rearrange: P_in = ${pOut.toLocaleString('en-GB')} / ${effPct/100} [1]\n• Answer: P_in = ${pIn.toLocaleString('en-GB')} W (${rFmt(pIn/1000,2)} kW) [1]`
+      };
+    },
+    // 16. Insulation payback time (F)
+    () => {
+      const item = rPick(['loft insulation', 'draught proofing', 'cavity wall insulation', 'floor insulation']);
+      const cost = rPick([300, 450, 600, 900, 1200, 1500, 2400]);
+      const saving = rPick([75, 100, 150, 200, 250, 300]);
+      const pb = cost / saving;
+      return {
+        key:'dyn-eff-payback', dynamic:true,
+        topic:'eff', tier:'F', marks:2, lines:4,
+        stem:`A homeowner installs ${item} at a cost of £${cost.toLocaleString('en-GB')}. It reduces annual heating bills by £${saving} per year.\nCalculate the payback time for this insulation.`,
+        ms:`• Payback time = installation cost / annual saving = ${cost.toLocaleString('en-GB')} / ${saving} [1]\n• Answer: ${rFmt(pb,2)} years [1]`
+      };
+    }
+  ];
+
+  /* --- B. 42 AUTHORED AQA EXAM-STYLE QUESTIONS ACROSS ALL 6 TOPICS --- */
+  const WS_STATIC_BANK = [
+    // TOPIC 1: STORES & PATHWAYS (7)
+    { topic:'stores', tier:'F', marks:2, lines:3,
+      stem:'State the principle of conservation of energy.',
+      ms:'• Energy can be transferred usefully, stored or dissipated [1]\n• Energy cannot be created or destroyed (total energy in a closed system remains constant) [1]' },
+    { topic:'stores', tier:'F', marks:3, lines:4,
+      stem:'Describe the main energy store changes and transfer pathway when a battery-powered toy car accelerates across a flat floor.',
+      ms:'• Energy decreases in the chemical store of the battery [1]\n• Transferred electrically (by current) to the motor, then mechanically to the wheels [1]\n• Energy increases in the kinetic store of the car (and thermal store of surroundings/motor) [1]' },
+    { topic:'stores', tier:'F', marks:3, lines:4,
+      stem:'A ball is thrown vertically upwards into the air and slows down until it reaches its highest point.\nDescribe the energy transfers as the ball rises (ignore air resistance).',
+      ms:'• Energy in the kinetic store decreases [1]\n• Energy in the gravitational potential store increases [1]\n• Energy is transferred mechanically (work done against gravity) [1]' },
+    { topic:'stores', tier:'F', marks:2, lines:3,
+      stem:'Explain what is meant by a "closed system" in Physics.',
+      ms:'• A system in which neither matter nor energy can enter or leave [1]\n• The net change in total energy of the system is always zero [1]' },
+    { topic:'stores', tier:'F', marks:3, lines:4,
+      stem:'A cyclist applies the brakes hard to stop at traffic lights.\nDescribe the energy store changes that occur while the bicycle is braking.',
+      ms:'• Energy in the kinetic store of the cyclist and bicycle decreases [1]\n• Work is done mechanically by friction [1]\n• Energy increases in the thermal store of the brake pads, wheels and surroundings [1]' },
+    { topic:'stores', tier:'F', marks:3, lines:4,
+      stem:'An electric kettle is switched on to boil cold water.\nIdentify the starting energy pathway, the main useful final store, and one unwanted store.',
+      ms:'• Pathway: electrically (via mains current) [1]\n• Useful final store: thermal store of the water [1]\n• Unwanted store: thermal store of the kettle body / surrounding air [1]' },
+    { topic:'stores', tier:'H', marks:4, lines:6,
+      stem:'A bungee jumper steps off a bridge. The bungee cord goes slack at first, then stretches to bring the jumper briefly to rest at the lowest point.\nDescribe the sequence of energy store changes from jumping off the bridge to reaching the lowest point.',
+      ms:'• Initially energy is in the gravitational potential store [1]\n• During freefall, Ep decreases and kinetic store increases [1]\n• Once the cord tightens, both Ep and Ek transfer mechanically into the elastic potential store of the cord [1]\n• At the lowest point Ek = 0 and elastic potential energy is maximum (with some energy dissipated to the thermal store of cord/air) [1]' },
+
+    // TOPIC 2: KINETIC, GPE & ELASTIC POTENTIAL (6)
+    { topic:'kge', tier:'F', marks:2, lines:3,
+      stem:'State two factors that determine the amount of energy in a moving object’s kinetic store.',
+      ms:'• Mass of the object [1]\n• Speed (or velocity) of the object [1]' },
+    { topic:'kge', tier:'H', marks:3, lines:4,
+      stem:'Car A and Car B have identical mass, but Car B travels at twice the speed of Car A.\nExplain why Car B requires four times the braking distance of Car A (assuming the same braking force).',
+      ms:'• Ek = ½ m v², so kinetic energy is proportional to speed squared (v²) [1]\n• Doubling speed multiplies kinetic energy by 2² = 4 [1]\n• Since work done to stop W = F s = Ek, with constant braking force F, distance s is 4 times greater [1]' },
+    { topic:'kge', tier:'F', marks:2, lines:3,
+      stem:'A student stretches a spring beyond its limit of proportionality.\nExplain why the equation Ee = ½ k e² can no longer be used accurately for this spring.',
+      ms:'• Beyond the limit of proportionality, force is no longer directly proportional to extension (Hooke’s law no longer applies) [1]\n• The spring deforms inelastically / spring constant k is no longer constant [1]' },
+    { topic:'kge', tier:'H', marks:3, lines:5,
+      stem:'A 0.050 kg arrow is fired from a bow that stored 40 J of elastic potential energy. Only 75% of this energy transfers into the arrow’s kinetic store.\nCalculate the launch speed of the arrow.',
+      ms:'• Kinetic energy of arrow = 0.75 × 40 = 30 J [1]\n• v = √(2Ek / m) = √(60 / 0.050) = √1200 [1]\n• v = 34.6 m/s (accept 35 m/s) [1]' },
+    { topic:'kge', tier:'F', marks:2, lines:3,
+      stem:'An astronaut jumps to a height of 0.50 m on Earth (g = 9.8 N/kg) and then uses the exact same jump energy on the Moon (g = 1.6 N/kg).\nExplain why the astronaut jumps much higher on the Moon.',
+      ms:'• Gravitational field strength g is much smaller on the Moon than on Earth [1]\n• Since h = Ep / (m g), for the same Ep and mass m, a smaller g gives a much larger height h [1]' },
+    { topic:'kge', tier:'H', marks:3, lines:4,
+      stem:'Describe how the energy in the Ep, Ek, and thermal stores changes over several swings of a real pendulum moving through air.',
+      ms:'• Ep and Ek transfer continuously back and forth (Ep max at ends, Ek max at bottom) [1]\n• Air resistance / pivot friction does work, gradually transferring mechanical energy to the thermal store [1]\n• Peak height and maximum speed decrease each swing until all energy is in the thermal store [1]' },
+
+    // TOPIC 3: SPECIFIC HEAT CAPACITY & RP1 (6)
+    { topic:'shc', tier:'F', marks:2, lines:3,
+      stem:'Define the term "specific heat capacity" of a substance.',
+      ms:'• The amount of energy required to raise the temperature of 1 kg of the substance [1]\n• by 1 °C (without a change of state) [1]' },
+    { topic:'shc', tier:'F', marks:3, lines:4,
+      stem:'In AQA Required Practical 1 (measuring specific heat capacity of a metal block), explain why:\n(a) the block is wrapped in an insulating jacket\n(b) a few drops of oil are placed in the thermometer hole.',
+      ms:'(a) Reduces thermal energy loss (dissipation) to the surroundings [1] so more of the measured energy heats the block [1]\n(b) Improves thermal contact / removes the insulating air gap between the block and thermometer [1]' },
+    { topic:'shc', tier:'H', marks:3, lines:5,
+      stem:'A student measures the specific heat capacity of aluminium in the school laboratory and obtains 1,080 J/kg °C. The textbook value is 900 J/kg °C.\nExplain why the student’s experimental value is higher than the textbook value.',
+      ms:'• Thermal energy is lost / dissipated to the surroundings during heating (and some heats the heater itself) [1]\n• Therefore a smaller temperature rise Δθ is recorded for the measured energy supplied ΔE [1]\n• Since c = ΔE / (m Δθ), dividing by a smaller Δθ gives a larger calculated value of c [1]' },
+    { topic:'shc', tier:'F', marks:6, lines:10,
+      stem:'Describe a method to determine the specific heat capacity of a 1.0 kg aluminium block in a school laboratory. Include the apparatus needed, the measurements to take, and how to calculate the value accurately. [6 marks]',
+      ms:'Level 3 (5–6 marks): Clear, logical method with full apparatus, measurements, calculation and accuracy steps.\nKey points:\n• Apparatus: 1 kg metal block, immersion heater, power supply, joulemeter (or ammeter + voltmeter + stopwatch), thermometer, balance, insulating jacket.\n• Measure initial temperature θ₁ and wrap block in insulation; add a drop of oil in the thermometer hole.\n• Switch on heater; record energy ΔE from joulemeter (or E = VIt) and temperature every minute for ~10 mins.\n• Record maximum temperature θ₂ (after switching off) to find Δθ = θ₂ − θ₁.\n• Calculate c = ΔE / (m Δθ), or plot Temperature vs Energy and use c = 1 / (m × gradient) on the straight-line section.' },
+    { topic:'shc', tier:'F', marks:2, lines:3,
+      stem:'Water has a very high specific heat capacity (4,200 J/kg °C) compared with oil (2,000 J/kg °C).\nExplain why water is a good choice for central heating radiators.',
+      ms:'• Water can store / absorb a large amount of thermal energy per kg for a small temperature rise [1]\n• It releases a large amount of thermal energy to the room as it cools down slowly [1]' },
+    { topic:'shc', tier:'H', marks:3, lines:5,
+      stem:'In RP1, a student plots a graph of Temperature (°C) on the y-axis against Energy supplied (J) on the x-axis for a 1.0 kg block. The straight section of the graph has a gradient of 0.0025 °C/J.\nCalculate the specific heat capacity of the block from this gradient.',
+      ms:'• Gradient = Δθ / ΔE = 1 / (m c) [1]\n• Therefore c = 1 / (m × gradient) = 1 / (1.0 × 0.0025) [1]\n• c = 400 J/kg °C [1]' },
+
+    // TOPIC 4: WORK DONE & POWER (6)
+    { topic:'power', tier:'F', marks:2, lines:3,
+      stem:'Define "power" and state the equivalence between 1 watt and joules per second.',
+      ms:'• Power is the rate of energy transfer (or rate of doing work) [1]\n• 1 watt (W) = 1 joule per second (1 J/s) [1]' },
+    { topic:'power', tier:'F', marks:3, lines:4,
+      stem:'Two identical electric motors, Motor X and Motor Y, lift identical 50 kg crates to a height of 8 m. Motor X takes 4 seconds and Motor Y takes 12 seconds.\nCompare the work done and power of Motor X and Motor Y.',
+      ms:'• Both motors do the exact same amount of work (same force and same vertical distance) [1]\n• Motor X has a higher power output than Motor Y [1]\n• Motor X has 3 times the power of Motor Y because it transfers the same energy in ⅓ of the time [1]' },
+    { topic:'power', tier:'F', marks:3, lines:5,
+      stem:'A shopper pushes a trolley with a horizontal force of 45 N over a distance of 24 m.\nCalculate the work done by the shopper.',
+      ms:'• W = F s [1]\n• W = 45 × 24 [1]\n• W = 1,080 J [1]' },
+    { topic:'power', tier:'H', marks:4, lines:6,
+      stem:'A 2.2 kW kettle contains 0.80 kg of water at 20 °C (c = 4,200 J/kg °C).\nCalculate the minimum time required to heat the water to 100 °C, assuming 100% efficiency.',
+      ms:'• ΔE = m c Δθ = 0.80 × 4,200 × (100 − 20) = 268,800 J [2]\n• Convert power: P = 2.2 kW = 2,200 W [1]\n• t = E / P = 268,800 / 2,200 = 122.2 s (accept 122 s) [1]' },
+    { topic:'power', tier:'F', marks:2, lines:3,
+      stem:'A weightlifter holds a 120 kg barbell completely still above their head for 5 seconds.\nHow much mechanical work is done on the barbell during those 5 seconds? Explain your answer.',
+      ms:'• 0 J (zero work done) [1]\n• Because the barbell does not move a distance (s = 0, and W = F s) [1]' },
+    { topic:'power', tier:'H', marks:3, lines:5,
+      stem:'A student of mass 60 kg runs up a flight of stairs of total vertical height 4.5 m in 3.6 s (g = 9.8 N/kg).\nCalculate the student’s useful power output.',
+      ms:'• Work done / Ep gain = m g h = 60 × 9.8 × 4.5 = 2,646 J [1]\n• P = W / t = 2,646 / 3.6 [1]\n• P = 735 W [1]' },
+
+    // TOPIC 5: DISSIPATION, INSULATION & EFFICIENCY / SANKEY (8)
+    { topic:'eff', tier:'F', marks:2, lines:3,
+      stem:'Explain what physicists mean when they say energy is "dissipated".',
+      ms:'• Energy is spread out / transferred to the thermal store of the surroundings [1]\n• In a less useful way (harder to recover for useful work) [1]' },
+    { topic:'eff', tier:'F', marks:3, lines:4,
+      stem:'Describe two ways to reduce unwanted energy transfers in the moving metal parts of a bicycle, and explain how each works.',
+      ms:'• Lubrication (oil/grease on chain/gears) [1] reduces friction between surfaces so less energy dissipates thermally [1]\n• Streamlining (smooth posture/helmet) reduces air resistance / drag (or tightening loose parts reduces vibration) [1]' },
+    { topic:'eff', tier:'F', marks:3, lines:4,
+      stem:'State two factors that affect the rate of energy transfer through the external walls of a building, and explain how one of those factors reduces heat loss.',
+      ms:'• Any two factors: thickness of the walls; thermal conductivity of the wall material; temperature difference between inside and outside [2]\n• Explanation: thicker walls OR lower thermal conductivity reduces the rate of conduction through the wall (slower cooling) [1]' },
+    { topic:'eff', tier:'F', marks:3, lines:4,
+      stem:'Explain how cavity wall insulation reduces the rate of energy loss from a house.',
+      ms:'• Foam/fibres fill the air gap between inner and outer brick walls [1]\n• Trapped pockets of air have very low thermal conductivity (reducing conduction) [1]\n• Prevents air from circulating, stopping convection currents in the cavity [1]' },
+    { topic:'eff', tier:'F', marks:3, lines:4,
+      stem:'On a scale Sankey diagram for a filament lamp, the total input arrow is 10 small squares wide and represents 100 J. The useful light arrow is 1.5 squares wide.\n(a) Calculate the useful light output.\n(b) Calculate the wasted thermal energy and the lamp’s efficiency.',
+      ms:'(a) 1 square = 10 J ⇒ 1.5 × 10 = 15 J [1]\n(b) Wasted energy = 100 − 15 = 85 J [1]\n    Efficiency = 15 / 100 = 0.15 or 15% [1]' },
+    { topic:'eff', tier:'H', marks:2, lines:3,
+      stem:'A company advertises a new electric heater as having an efficiency of 115%.\nExplain why this claim is scientifically impossible.',
+      ms:'• Efficiency = useful output / total input cannot exceed 1 (100%) [1]\n• Creating extra energy violates the principle of conservation of energy [1]' },
+    { topic:'eff', tier:'H', marks:3, lines:4,
+      stem:'A homeowner compares loft insulation (cost £450, saves £225/year) with double glazing (cost £4,800, saves £160/year).\nCalculate the payback time for each and advise which is more cost-effective.',
+      ms:'• Loft insulation payback = 450 / 225 = 2 years [1]\n• Double glazing payback = 4,800 / 160 = 30 years [1]\n• Loft insulation is far more cost-effective (much shorter payback time & lower upfront cost) [1]' },
+    { topic:'eff', tier:'F', marks:6, lines:10,
+      stem:'A student investigates how the thickness of newspaper wrapped around a beaker of hot water affects its rate of cooling.\nPlan an investigation the student could carry out. State the independent, dependent and control variables, and explain how to ensure valid results. [6 marks]',
+      ms:'Level 3 (5–6 marks): Complete, repeatable plan with clear variables and method.\nKey points:\n• Independent variable: thickness (number of layers) of newspaper insulation.\n• Dependent variable: temperature drop of the water over a fixed time (e.g. 10 minutes).\n• Control variables: same volume of water, same starting temperature (e.g. 80 °C), same beaker material/size, lid on top, same room temperature.\n• Method: pour fixed volume of hot water into beaker, record initial temp, start stopwatch, record final temp after 10 min; repeat with 1, 2, 3, 4 layers (plus control with 0 layers).\n• Validity: repeat readings & calculate mean; use a lid to reduce evaporation/convection from surface.' },
+
+    // TOPIC 6: NATIONAL & GLOBAL ENERGY RESOURCES (9)
+    { topic:'resources', tier:'F', marks:2, lines:3,
+      stem:'State what is meant by a "renewable energy resource" and give two examples.',
+      ms:'• An energy resource that is being (or can be) replenished as quickly as it is used [1]\n• Any two: wind, solar, hydroelectric, tidal, wave, geothermal, biofuel [1]' },
+    { topic:'resources', tier:'F', marks:3, lines:4,
+      stem:'Explain why nuclear fuel is classed as non-renewable, even though it does not release carbon dioxide during electricity generation.',
+      ms:'• Nuclear power uses finite reserves of uranium (or plutonium) ore [1]\n• Once fission occurs, the fuel cannot be replenished at the rate it is used [1]\n• Zero CO₂ emissions relates to greenhouse gases, not renewability [1]' },
+    { topic:'resources', tier:'F', marks:3, lines:4,
+      stem:'Give one advantage and two disadvantages of generating electricity using offshore wind turbines.',
+      ms:'• Advantage (any 1): renewable / no fuel cost / no CO₂ or pollutant gases while running / windier offshore [1]\n• Disadvantages (any 2): unreliable / intermittent when wind drops; high build & maintenance cost at sea; visual/noise impact or hazard to wildlife/shipping [2]' },
+    { topic:'resources', tier:'F', marks:3, lines:4,
+      stem:'Explain why biofuel is often described as "carbon-neutral", and give one reason why it may not be completely carbon-neutral in practice.',
+      ms:'• Growing plants absorb CO₂ by photosynthesis [1]\n• Which balances the CO₂ released when the biofuel is burned [1]\n• In practice, fossil fuels are used in farming machinery, fertilisers, processing and transport (or deforestation removes carbon sinks) [1]' },
+    { topic:'resources', tier:'H', marks:3, lines:4,
+      stem:'Explain why hydroelectric pumped-storage power stations are especially valuable to the UK National Grid during sudden peaks in electricity demand.',
+      ms:'• Very fast startup time (under 1 minute) compared with nuclear or coal [1]\n• Water can be released from an upper reservoir through turbines immediately when demand spikes [1]\n• During surplus off-peak supply (e.g. windy nights), excess electricity pumps water back uphill to store Ep [1]' },
+    { topic:'resources', tier:'F', marks:3, lines:4,
+      stem:'Compare tidal barrage power with wave power in terms of reliability and environmental impact.',
+      ms:'• Reliability: Tidal is highly predictable (follows lunar tide tables twice daily), whereas wave power depends on unpredictable weather/wind [2]\n• Environmental impact: Tidal barrages flood/alter estuaries and harm wading bird/fish habitats; wave devices can hazard boats or suffer storm damage [1]' },
+    { topic:'resources', tier:'H', marks:6, lines:10,
+      stem:'The UK plans to meet electricity demand on a cold, calm winter evening while reducing carbon emissions.\nEvaluate the use of solar panels, natural gas, and nuclear power stations to meet this demand. [6 marks]',
+      ms:'Level 3 (5–6 marks): Balanced evaluation covering reliability, emissions, startup time and clear justified conclusion.\nKey points:\n• Solar: renewable, zero running CO₂, low running cost — BUT produces zero electricity on a winter evening (no sunlight) unless paired with expensive large-scale battery storage.\n• Nuclear: very reliable 24/7 baseload, high energy density, zero CO₂ during operation — BUT non-renewable, very slow startup (cannot respond quickly to sudden evening peaks), expensive decommissioning & radioactive waste storage.\n• Natural gas: reliable, fast startup for winter evening surges, lower CO₂ than coal — BUT non-renewable fossil fuel, still emits CO₂ contributing to global warming.\n• Conclusion: Nuclear provides clean baseload, gas (or hydro/storage) covers rapid evening peaks, while solar alone cannot meet winter evening demand.' },
+    { topic:'resources', tier:'F', marks:3, lines:4,
+      stem:'Explain why the UK has seen a major shift away from coal power stations toward wind, solar and natural gas since 2010.',
+      ms:'• Environmental/climate agreements (e.g. Net Zero targets) to cut CO₂ and SO₂ (acid rain) emissions [1]\n• Falling cost and improved technology of wind turbines and solar panels [1]\n• Government carbon pricing/policies and public concern making coal uneconomical [1]' },
+    { topic:'resources', tier:'F', marks:2, lines:3,
+      stem:'State one advantage and one limitation of geothermal power stations.',
+      ms:'• Advantage: reliable 24/7 renewable supply / very low emissions / small land footprint [1]\n• Limitation: only cost-effective in volcanically active regions (e.g. Iceland) or requires very expensive deep drilling [1]' }
+  ].map((q, i) => ({ ...q, key: 'sta-' + i, dynamic: false }));
+
+  /* --- WORKSHEET STATE --- */
+  let wsState = {
+    count: 8,
+    tier: 'All',
+    topics: WS_TOPICS.map(t => t.id),
+    title: 'GCSE Physics — Topic 1: Energy Worksheet',
+    className: '',
+    spacing: 'standard',
+    includeEqSheet: false,
+    previewMode: 'student',
+    questions: [],
+    requestedCount: 8,
+    matchingCount: 0
+  };
+
+  function shuffle(arr){
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--){
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function buildCandidatePool(){
+    const dynamicQs = WS_GENERATORS.map(fn => fn());
+    return [...dynamicQs, ...WS_STATIC_BANK].filter(q =>
+      wsState.topics.includes(q.topic) && (wsState.tier === 'All' || q.tier === wsState.tier)
+    );
+  }
+
+  function generateWorksheetQuestions(){
+    if (!wsState.topics.length){
+      wsState.questions = [];
+      wsState.matchingCount = 0;
+      return;
+    }
+    const pool = buildCandidatePool();
+    wsState.matchingCount = pool.length;
+    wsState.requestedCount = wsState.count;
+    const shuffled = shuffle(pool);
+    const target = Math.max(1, Math.min(wsState.count, shuffled.length));
+    const picked = [];
+    const usedIdx = new Set();
+
+    // Round-robin across selected topics for balanced coverage
+    while (picked.length < target){
+      let addedThisRound = false;
+      for (const tid of shuffle(wsState.topics)){
+        if (picked.length >= target) break;
+        const idx = shuffled.findIndex((q, i) => !usedIdx.has(i) && q.topic === tid);
+        if (idx !== -1){
+          usedIdx.add(idx);
+          picked.push(shuffled[idx]);
+          addedThisRound = true;
+        }
+      }
+      if (!addedThisRound) break;
+    }
+    wsState.questions = picked;
+  }
+
+  function topicLabel(id){
+    return (WS_TOPICS.find(t => t.id === id) || {}).label || id;
+  }
+
+  function totalMarks(){
+    return wsState.questions.reduce((s, q) => s + q.marks, 0);
+  }
+
+  function lineCountFor(q){
+    const base = q.lines || 4;
+    if (wsState.spacing === 'compact') return Math.max(2, Math.round(base * 0.65));
+    if (wsState.spacing === 'extra') return base + 2;
+    return base;
+  }
+
+  function eqSheetPreviewHtml(){
+    if (!wsState.includeEqSheet || typeof EQUATION_REF === 'undefined') return '';
+    return `
+      <div class="ws-eq-appendix">
+        <h4 style="margin:0 0 4px;font-size:.9rem;color:var(--brand)">Appendix — AQA Paper 1 Energy Equations</h4>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Quantity</th><th>Equation</th><th>Units</th><th>Exam Status</th></tr></thead>
+            <tbody>${EQUATION_REF.map(e => `<tr><td>${esc(e.name)}</td><td><b>${esc(e.eq)}</b></td><td>${esc(e.units)}</td><td>${esc(e.status)}</td></tr>`).join('')}</tbody>
+          </table>
+        </div>
+      </div>`;
+  }
+
+  function eqSheetExportHtml(){
+    if (!wsState.includeEqSheet || typeof EQUATION_REF === 'undefined') return '';
+    const rows = EQUATION_REF.map(e => `
+      <tr>
+        <td style="border:1px solid #cbd5e1;padding:5px 8px;">${esc(e.name)}</td>
+        <td style="border:1px solid #cbd5e1;padding:5px 8px;"><strong>${esc(e.eq)}</strong></td>
+        <td style="border:1px solid #cbd5e1;padding:5px 8px;">${esc(e.units)}</td>
+        <td style="border:1px solid #cbd5e1;padding:5px 8px;">${esc(e.status)}</td>
+      </tr>`).join('');
+    return `
+      <div style="margin-top:16px;padding-top:10px;border-top:2px solid #a51a24;page-break-inside:avoid;">
+        <div style="font-size:11pt;font-weight:bold;color:#a51a24;margin-bottom:6px;">Appendix — AQA Paper 1 Energy Equation Reference</div>
+        <table style="width:100%;border-collapse:collapse;font-size:9.5pt;">
+          <thead>
+            <tr style="background:#f8fafc;">
+              <th style="border:1px solid #cbd5e1;padding:5px 8px;text-align:left;">Quantity</th>
+              <th style="border:1px solid #cbd5e1;padding:5px 8px;text-align:left;">Equation</th>
+              <th style="border:1px solid #cbd5e1;padding:5px 8px;text-align:left;">Units</th>
+              <th style="border:1px solid #cbd5e1;padding:5px 8px;text-align:left;">Exam Status</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>`;
+  }
+
+  function renderWorksheetView(){
+    const root = $('view-ws');
+    if (!root) return;
+    if (!wsState.questions.length && wsState.topics.length) generateWorksheetQuestions();
+
+    const availTotal = WS_GENERATORS.length + WS_STATIC_BANK.length;
+    const matchCount = buildCandidatePool().length;
+    wsState.matchingCount = matchCount;
+
+    root.innerHTML = `
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px">
+          <div>
+            <h2>AQA GCSE Physics: Energy — Worksheet Generator <span class="tag info" style="vertical-align:middle">v3.2</span></h2>
+            <p class="sub" style="margin-bottom:0">Build randomised AQA exam-style worksheets &amp; matching teacher mark schemes from ${availTotal} templates (${WS_GENERATORS.length} dynamic calculations with fresh numbers + ${WS_STATIC_BANK.length} authored exam questions).</p>
+          </div>
+          <button type="button" class="btn pri" onclick="wsRefreshQuestions()">&#8635; Refresh Questions</button>
+        </div>
+
+        <div class="ws-toolbar">
+          <div class="fld">
+            <label>Worksheet Title</label>
+            <input type="text" id="ws-title" value="${esc(wsState.title)}" oninput="wsUpdateMeta()">
+          </div>
+          <div class="fld">
+            <label>Class / Set (optional)</label>
+            <input type="text" id="ws-class" value="${esc(wsState.className)}" placeholder="e.g. 10X1 Physics" oninput="wsUpdateMeta()">
+          </div>
+          <div class="fld">
+            <label>Number of Questions <span>(pool: ${matchCount})</span></label>
+            <select id="ws-count" onchange="wsSetCount(Number(this.value))">
+              ${[4,5,6,8,10,12,15,20,25,30].map(n => `<option value="${n}" ${wsState.count===n?'selected':''}>${n} questions</option>`).join('')}
+            </select>
+          </div>
+          <div class="fld">
+            <label>Exam Tier</label>
+            <select id="ws-tier" onchange="wsSetTier(this.value)">
+              <option value="All" ${wsState.tier==='All'?'selected':''}>Mixed (Foundation &amp; Higher)</option>
+              <option value="F" ${wsState.tier==='F'?'selected':''}>Foundation Tier Only</option>
+              <option value="H" ${wsState.tier==='H'?'selected':''}>Higher Tier Only</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px">
+          <h4 style="margin:0;font-size:.92rem">Topics to Include</h4>
+          <div class="btn-row">
+            <button type="button" class="btn sm" onclick="wsSelectAllTopics(true)">Select All</button>
+            <button type="button" class="btn sm" onclick="wsSelectAllTopics(false)">Clear All</button>
+          </div>
+        </div>
+        <div class="ws-topics-grid">
+          ${WS_TOPICS.map(t => `
+            <label class="ws-tcheck">
+              <input type="checkbox" ${wsState.topics.includes(t.id)?'checked':''} onchange="wsToggleTopic('${t.id}', this.checked)">
+              <span>${esc(t.label)}</span>
+            </label>
+          `).join('')}
+        </div>
+
+        <div class="ws-options-bar">
+          <label>Writing Space:
+            <select id="ws-spacing" onchange="wsSetSpacing(this.value)">
+              <option value="compact" ${wsState.spacing==='compact'?'selected':''}>Compact (Save Paper)</option>
+              <option value="standard" ${wsState.spacing==='standard'?'selected':''}>Standard Exam Lines</option>
+              <option value="extra" ${wsState.spacing==='extra'?'selected':''}>Extra Working Space</option>
+            </select>
+          </label>
+          <label>
+            <input type="checkbox" ${wsState.includeEqSheet?'checked':''} onchange="wsToggleEqSheet(this.checked)">
+            <span>Include Equation Reference Sheet on Export</span>
+          </label>
+        </div>
+
+        <div class="ws-export-bar">
+          <div class="ws-export-group">
+            <b style="font-size:.8rem;color:var(--ink-2)">Student Worksheet:</b>
+            <button type="button" class="btn pri sm" onclick="wsExportWord('student')">Export Word (.doc)</button>
+            <button type="button" class="btn sm" onclick="wsExportPDF('student')">Export PDF</button>
+          </div>
+          <div class="ws-divider"></div>
+          <div class="ws-export-group">
+            <b style="font-size:.8rem;color:var(--ink-2)">Answer Sheet:</b>
+            <button type="button" class="btn good sm" onclick="wsExportWord('answers')">Export Word (.doc)</button>
+            <button type="button" class="btn sm" onclick="wsExportPDF('answers')">Export PDF</button>
+          </div>
+          <div class="ws-divider"></div>
+          <div class="ws-export-group" style="margin-left:auto">
+            <button type="button" class="btn sm" onclick="wsRefreshQuestions()">&#8635; Refresh All</button>
+          </div>
+        </div>
+
+        <div class="subtabs" style="margin-bottom:12px">
+          <button type="button" class="stab ${wsState.previewMode==='student'?'active':''}" onclick="wsSetPreview('student')">Student Worksheet Preview (${wsState.questions.length} Qs &bull; ${totalMarks()} marks)</button>
+          <button type="button" class="stab ${wsState.previewMode==='answers'?'active':''}" onclick="wsSetPreview('answers')">Answer Sheet / Mark Scheme Preview</button>
+        </div>
+
+        <div id="ws-preview-mount"></div>
+      </div>
+    `;
+    renderWorksheetPreview();
+  }
+
+  function renderWorksheetPreview(){
+    const mount = $('ws-preview-mount');
+    if (!mount) return;
+    if (!wsState.questions.length){
+      mount.innerHTML = `<div class="callout warn">Please select at least one topic above to generate exam-style questions.</div>`;
+      return;
+    }
+    const isAns = wsState.previewMode === 'answers';
+    const tot = totalMarks();
+    const fCount = wsState.questions.filter(q => q.tier === 'F').length;
+    const hCount = wsState.questions.filter(q => q.tier === 'H').length;
+    const dCount = wsState.questions.filter(q => q.dynamic).length;
+    const dateStr = new Date().toLocaleDateString('en-GB');
+    const shortNote = wsState.questions.length < wsState.count
+      ? `<div class="callout info" style="margin-bottom:12px;font-size:.82rem">Showing all <b>${wsState.questions.length}</b> matching questions available for your current topic/tier filter (requested ${wsState.count}). Select more topics or switch to Mixed tier to add more.</div>`
+      : '';
+
+    mount.innerHTML = `
+      ${shortNote}
+      <div class="ws-summary-strip">
+        <span class="tag info">${wsState.questions.length} questions</span>
+        <span class="tag">${tot} total marks</span>
+        <span class="tag good">${fCount} Foundation</span>
+        <span class="tag pur">${hCount} Higher</span>
+        <span class="tag warn">${dCount} Dynamic calculations</span>
+      </div>
+      <div class="ws-paper">
+        <div class="ws-paper-hdr">
+          <img src="${LOGO_URI}" alt="St Oscar Romero Crest">
+          <div style="flex:1;min-width:200px">
+            <h3 style="margin:0;font-size:1.1rem;color:var(--ink)">${esc(wsState.title || 'GCSE Physics: Energy Worksheet')}${isAns ? ' — MARK SCHEME' : ''}</h3>
+            <p class="muted" style="margin:2px 0 0">St Oscar Romero Catholic School &bull; AQA GCSE Physics / Combined Science (8463 / 8464) &bull; ${wsState.tier==='All'?'Mixed Tier':wsState.tier==='F'?'Foundation Tier':'Higher Tier'}</p>
+          </div>
+          <div style="text-align:right">
+            <span class="tag ${isAns?'good':'info'}" style="font-size:.82rem">Total: ${tot} marks</span>
+          </div>
+        </div>
+
+        ${!isAns ? `
+          <div class="ws-meta-grid">
+            <div class="ws-meta-box"><b>Name:</b> _________________</div>
+            <div class="ws-meta-box"><b>Class:</b> ${esc(wsState.className || '___________')}</div>
+            <div class="ws-meta-box"><b>Date:</b> ${dateStr}</div>
+            <div class="ws-meta-box"><b>Score:</b> _____ / ${tot}</div>
+          </div>
+          <p class="muted" style="margin:0 0 12px"><i>Instructions: Answer all questions in the spaces provided. Show full working for all calculations and include SI units. Take g = 9.8 N/kg where needed.</i></p>
+        ` : `
+          <div class="callout good" style="margin-bottom:14px;font-size:.84rem"><b>Teacher Mark Scheme:</b> Square brackets e.g. <code>[1]</code> indicate marking points. Accept correct rounding to 2 or 3 significant figures unless stated otherwise; apply Error Carried Forward (ECF) where appropriate.</div>
+        `}
+
+        ${wsState.questions.map((q, idx) => `
+          <div class="ws-qitem">
+            <div class="ws-qhead">
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+                <b>Question ${idx + 1}</b>
+                <span class="tag">${esc(topicLabel(q.topic))}</span>
+                <span class="tag ${q.tier==='H'?'pur':'info'}">${q.tier==='H'?'Higher':'Foundation'}</span>
+                ${q.dynamic ? `<span class="tag warn" title="Numbers regenerate automatically on refresh">Dynamic</span>` : ''}
+              </div>
+              <div class="ws-qtools">
+                <button type="button" class="ws-qbtn" title="Swap this question for another" onclick="wsSwapSingle(${idx})">&#8635; Swap</button>
+                <button type="button" class="ws-qbtn" title="Remove this question" onclick="wsRemoveSingle(${idx})">&times;</button>
+                <b style="font-size:.84rem;margin-left:4px">[${q.marks} ${q.marks===1?'mark':'marks'}]</b>
+              </div>
+            </div>
+            <p class="ws-qstem">${esc(q.stem)}</p>
+            ${!isAns
+              ? `<div class="ws-lines ${wsState.spacing}">${'<div class="ws-line"></div>'.repeat(lineCountFor(q))}</div>`
+              : `<div class="ws-ans-box"><b>Mark Scheme:</b>\n${esc(q.ms)}</div>`
+            }
+          </div>
+        `).join('')}
+
+        ${eqSheetPreviewHtml()}
+      </div>
+    `;
+  }
+
+  /* --- EXPORT BUILDER (Clean A4 HTML for Word .doc and Print-to-PDF) --- */
+  function buildExportHTML(mode, forWord){
+    const isAns = mode === 'answers';
+    const tot = totalMarks();
+    const dateStr = new Date().toLocaleDateString('en-GB');
+    const title = (wsState.title || 'GCSE Physics: Energy Worksheet') + (isAns ? ' — Answer Sheet & Mark Scheme' : '');
+    const tierTxt = wsState.tier === 'All' ? 'Mixed (Foundation & Higher)' : wsState.tier === 'F' ? 'Foundation Tier' : 'Higher Tier';
+    const lineH = wsState.spacing === 'compact' ? 18 : wsState.spacing === 'extra' ? 28 : 23;
+
+    const qBlocks = wsState.questions.map((q, idx) => {
+      const linesHtml = !isAns
+        ? Array.from({length: lineCountFor(q)}, () =>
+            `<div class="ws-print-line ${wsState.spacing}" style="border-bottom:1px dotted #64748b;height:${lineH}px;font-size:1px;">&nbsp;</div>`
+          ).join('')
+        : `<div style="margin-top:8px;padding:8px 10px;background:#f0fdf4;border-left:3px solid #15803d;font-size:10pt;line-height:1.45;color:#111827;"><strong>Mark Scheme:</strong><br>${htmlBr(q.ms)}</div>`;
+
+      return `
+        <div class="ws-print-q" style="border:1px solid #cbd5e1;padding:10px 12px;margin-bottom:11px;page-break-inside:avoid;break-inside:avoid;background:#ffffff;">
+          <table style="width:100%;border-collapse:collapse;margin-bottom:5px;">
+            <tr>
+              <td style="padding:0;border:none;font-weight:bold;font-size:10.5pt;color:#a51a24;">Question ${idx+1} <span style="font-weight:normal;font-size:9pt;color:#475569;">(${esc(topicLabel(q.topic))} &bull; ${q.tier==='H'?'Higher':'Foundation'})</span></td>
+              <td style="padding:0;border:none;text-align:right;font-weight:bold;font-size:10pt;color:#111827;white-space:nowrap;">[${q.marks} ${q.marks===1?'mark':'marks'}]</td>
+            </tr>
+          </table>
+          <div style="font-size:10.5pt;line-height:1.45;margin-bottom:5px;color:#111827;">${htmlBr(q.stem)}</div>
+          ${linesHtml}
+        </div>
+      `;
+    }).join('');
+
+    const headerHtml = `
+      <table style="width:100%;border-collapse:collapse;border-bottom:2px solid #a51a24;margin-bottom:12px;">
+        <tr>
+          <td style="width:62px;padding:0 10px 8px 0;border:none;vertical-align:middle;">
+            <img src="${LOGO_URI}" width="50" height="50" alt="Crest" style="width:50px;height:50px;object-fit:contain;">
+          </td>
+          <td style="padding:0 0 8px 0;border:none;vertical-align:middle;">
+            <div style="font-size:13.5pt;font-weight:bold;color:#111827;">${esc(title)}</div>
+            <div style="font-size:9pt;color:#475569;">St Oscar Romero Catholic School &bull; AQA GCSE Physics / Science (8463 / 8464) &bull; ${tierTxt}</div>
+          </td>
+          <td style="padding:0 0 8px 8px;border:none;text-align:right;vertical-align:middle;font-size:10.5pt;font-weight:bold;color:#a51a24;white-space:nowrap;">
+            Total: ${tot} marks
+          </td>
+        </tr>
+      </table>
+      ${!isAns ? `
+        <table style="width:100%;border-collapse:collapse;margin-bottom:10px;font-size:9.5pt;">
+          <tr>
+            <td style="border:1px solid #cbd5e1;padding:6px 8px;color:#111827;"><strong>Name:</strong> _____________________</td>
+            <td style="border:1px solid #cbd5e1;padding:6px 8px;color:#111827;"><strong>Class:</strong> ${esc(wsState.className || '____________')}</td>
+            <td style="border:1px solid #cbd5e1;padding:6px 8px;color:#111827;"><strong>Date:</strong> ${dateStr}</td>
+            <td style="border:1px solid #cbd5e1;padding:6px 8px;color:#111827;"><strong>Score:</strong> _____ / ${tot}</td>
+          </tr>
+        </table>
+        <p style="font-size:9pt;color:#334155;margin:0 0 11px;"><em>Instructions: Answer all questions in the spaces provided. Show clear working and units for all calculations. Take g = 9.8 N/kg where required.</em></p>
+      ` : `
+        <p style="font-size:9pt;color:#15803d;margin:0 0 11px;padding:6px 10px;background:#f0fdf4;border:1px solid #bbf7d0;"><strong>Teacher Mark Scheme:</strong> Award marks for each point shown in square brackets e.g. [1]. Accept 2–3 s.f. and apply Error Carried Forward (ECF) for multi-step calculations.</p>
+      `}
+      ${qBlocks}
+      ${eqSheetExportHtml()}
+    `;
+
+    if (!forWord) return headerHtml;
+
+    return `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<title>${esc(title)}</title>
+<!--[if gte mso 9]><xml>
+<w:WordDocument>
+  <w:View>Print</w:View>
+  <w:Zoom>100</w:Zoom>
+  <w:DoNotOptimizeForBrowser/>
+</w:WordDocument>
+</xml><![endif]-->
+<style>
+  @page { size: A4; margin: 1.6cm; }
+  body { font-family: Calibri, Arial, sans-serif; color: #111827; font-size: 10.5pt; line-height: 1.4; background: #ffffff; }
+  table { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+</style>
+</head>
+<body>${headerHtml}</body>
+</html>`;
+  }
+
+  /* --- GLOBAL HANDLERS --- */
+  window.renderWorksheetView = renderWorksheetView;
+  window.wsRefreshQuestions = () => { generateWorksheetQuestions(); renderWorksheetView(); };
+  window.wsSetCount = n => { wsState.count = n; generateWorksheetQuestions(); renderWorksheetView(); };
+  window.wsSetTier = t => { wsState.tier = t; generateWorksheetQuestions(); renderWorksheetView(); };
+  window.wsSetSpacing = s => { wsState.spacing = s; renderWorksheetPreview(); };
+  window.wsToggleEqSheet = c => { wsState.includeEqSheet = !!c; renderWorksheetPreview(); };
+  window.wsSetPreview = m => { wsState.previewMode = m; renderWorksheetView(); };
+  window.wsUpdateMeta = () => {
+    wsState.title = $('ws-title')?.value || '';
+    wsState.className = $('ws-class')?.value || '';
+    renderWorksheetPreview();
+  };
+  window.wsToggleTopic = (id, checked) => {
+    if (checked && !wsState.topics.includes(id)) wsState.topics.push(id);
+    if (!checked) wsState.topics = wsState.topics.filter(x => x !== id);
+    generateWorksheetQuestions();
+    renderWorksheetView();
+  };
+  window.wsSelectAllTopics = all => {
+    wsState.topics = all ? WS_TOPICS.map(t => t.id) : [];
+    generateWorksheetQuestions();
+    renderWorksheetView();
+  };
+  window.wsSwapSingle = idx => {
+    const cur = wsState.questions[idx];
+    if (!cur) return;
+    const usedKeys = new Set(wsState.questions.map(q => q.key));
+    const pool = buildCandidatePool();
+    const candidates = shuffle(pool.filter(q => !usedKeys.has(q.key)));
+    if (!candidates.length){
+      // If all matching keys are on the sheet and it's dynamic, regenerate fresh numbers
+      if (cur.dynamic){
+        const sameDyn = pool.find(q => q.key === cur.key);
+        if (sameDyn) { wsState.questions[idx] = sameDyn; renderWorksheetPreview(); return; }
+      }
+      alert('No other unused questions match your current topic/tier filters.');
+      return;
+    }
+    const sameTopic = candidates.find(q => q.topic === cur.topic);
+    wsState.questions[idx] = sameTopic || candidates[0];
+    renderWorksheetPreview();
+  };
+  window.wsRemoveSingle = idx => {
+    wsState.questions.splice(idx, 1);
+    renderWorksheetView();
+  };
+  window.wsExportWord = mode => {
+    if (!wsState.questions.length) { alert('Please select at least one topic first.'); return; }
+    const html = buildExportHTML(mode, true);
+    const blob = new Blob(['\ufeff', html], { type: 'application/msword;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const slug = (wsState.title || 'gcse-energy-worksheet').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'gcse-energy-worksheet';
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `${slug}-${mode==='answers'?'mark-scheme':'student-worksheet'}.doc`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1200);
+  };
+  window.wsExportPDF = mode => {
+    if (!wsState.questions.length) { alert('Please select at least one topic first.'); return; }
+    const pm = $('print-mount');
+    pm.innerHTML = buildExportHTML(mode, false);
+    const prevTitle = document.title;
+    document.title = (wsState.title || 'GCSE Energy Worksheet') + (mode === 'answers' ? ' - Mark Scheme' : ' - Student Worksheet');
+    window.print();
+    setTimeout(() => { document.title = prevTitle; }, 400);
+  };
+
+  // Hook cleanly into existing app lifecycle
+  const origInit = window.initAllViews;
+  window.initAllViews = function(){
+    if (typeof origInit === 'function') origInit();
+    renderWorksheetView();
+  };
+  renderWorksheetView();
+})();
 </script>
 </body>
 </html>
